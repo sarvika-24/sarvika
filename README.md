@@ -23,22 +23,15 @@ I am a third-year Electronics and Communication Engineering student with a stron
 - FPGA
 - Digital Electronics
 - Digital Logic Design
-- Embedded Systems
-- Arduino
 
 ### Programming
 - Verilog HDL
 - C
 - Java
-- MATLAB
-- Simulink
 
 ### Tools
 - Xilinx Vivado
-- Arduino IDE
-- Git
-- GitHub
-
+- ModelSim
 ---
 
 ## 🚀 Projects
