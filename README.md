@@ -70,3 +70,24 @@ To build a strong career in VLSI and Digital Design by continuously learning, de
 - 📧 Email: sarvika241@gmail.com
 
 ⭐ Thank you for visiting my profile!
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,java,python,arduino,vivado" />
+</p>
+
+**Hardware Description Language:** Verilog HDL
+
+**Simulation Tools:** ModelSim, Xilinx Vivado
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sarvika2401&show_icons=true&theme=default&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarvika2401&layout=compact&theme=default&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarvika2401&theme=default&hide_border=true" />
+</p>
