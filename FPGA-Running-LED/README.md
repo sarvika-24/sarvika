@@ -1,6 +1,6 @@
 # FPGA Running LED Controller Using Verilog HDL
 
-\<p align="center">   \*\*16-Bit LED Pattern Generator on Basys 3 FPGA\*\* \</p>
+<p align="center">   **16-Bit LED Pattern Generator on Basys 3 FPGA** </p>
 
 ## Project Overview
 
