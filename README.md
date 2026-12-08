@@ -67,6 +67,6 @@ To build a strong career in VLSI and Digital Design by continuously learning, de
 ## 📫 Connect with Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/sarvika24/
-- 📧 Email: s.sarvika24@gmail.com
+- 📧 Email: sarvika241@gmail.com
 
 ⭐ Thank you for visiting my profile!
